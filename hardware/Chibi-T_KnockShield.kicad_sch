@@ -7,7 +7,7 @@
 	(title_block
 		(title "Chibi-T_KnockShield ノック検出シールド")
 		(date "2026-12-24")
-		(rev "0.2")
+		(rev "0.3")
 		(comment 1 "試作前。実機では未確認")
 		(comment 2 "TI SLIS110C を基に作成")
 	)
@@ -3719,7 +3719,7 @@
 		(dnp no)
 		(uuid "5be87c19-8783-53fc-8881-cb7183a58f88")
 		(property "Reference" "R2"
-			(at 156.21 91.9 90)
+			(at 156.21 86.5 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3727,7 +3727,7 @@
 			)
 		)
 		(property "Value" "100k 1%"
-			(at 165.1 91.9 90)
+			(at 163.42 86.5 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4472,7 +4472,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "27pF C0G"
+		(property "Value" "15pF C0G"
 			(at 132.08 121.92 0)
 			(effects
 				(font
@@ -4499,7 +4499,7 @@
 			)
 			(hide yes)
 		)
-		(property "MPN" "CC0603JRNPO9BN270"
+		(property "MPN" "CL10C150JB8NNNC"
 			(at 134.62 120.65 0)
 			(effects
 				(font
@@ -4508,7 +4508,7 @@
 			)
 			(hide yes)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 134.62 120.65 0)
 			(effects
 				(font
@@ -4517,7 +4517,7 @@
 			)
 			(hide yes)
 		)
-		(property "LCSC" "C107045"
+		(property "LCSC" "C1644"
 			(at 134.62 120.65 0)
 			(effects
 				(font
@@ -4615,7 +4615,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "27pF C0G"
+		(property "Value" "15pF C0G"
 			(at 147.32 129.54 0)
 			(effects
 				(font
@@ -4642,7 +4642,7 @@
 			)
 			(hide yes)
 		)
-		(property "MPN" "CC0603JRNPO9BN270"
+		(property "MPN" "CL10C150JB8NNNC"
 			(at 144.78 128.27 0)
 			(effects
 				(font
@@ -4651,7 +4651,7 @@
 			)
 			(hide yes)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 144.78 128.27 0)
 			(effects
 				(font
@@ -4660,7 +4660,7 @@
 			)
 			(hide yes)
 		)
-		(property "LCSC" "C107045"
+		(property "LCSC" "C1644"
 			(at 144.78 128.27 0)
 			(effects
 				(font
@@ -9175,6 +9175,147 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 152.4 88.9)
+			(xy 152.4 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d048445-0660-5ed5-a6fa-abdec0d5eac3")
+	)
+	(wire
+		(pts
+			(xy 152.4 93.98)
+			(xy 156.21 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5a52f93-0fec-5d95-9a21-ff26ed010813")
+	)
+	(junction
+		(at 152.4 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8d47c97c-f4b5-5bc2-9dab-4a297d71af61")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 160.02 93.98 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2d3ca3a5-481d-52cb-8fa5-f5d864783e0b")
+		(property "Reference" "C10"
+			(at 147.42 96.98 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "15pF C0G"
+			(at 154.62 96.98 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 160.02 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Datasheet" ""
+			(at 160.02 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "MPN" "CL10C150JB8NNNC"
+			(at 160.02 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 160.02 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "LCSC" "C1644"
+			(at 160.02 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(pin "1"
+			(uuid "3dc9150a-800b-5924-93e0-d4cf283264b5")
+		)
+		(pin "2"
+			(uuid "5f070362-8897-5651-b400-28692b6ce41e")
+		)
+		(instances
+			(project "Chibi-T_KnockShield"
+				(path "/9df8d004-2816-50da-93b7-7d99635c31c6"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 163.83 93.98)
+			(xy 167.64 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59fc7c20-cda4-5d4e-a113-0b75bb836c6e")
+	)
+	(wire
+		(pts
+			(xy 167.64 93.98)
+			(xy 167.64 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7dcb7e1e-97c0-54e8-badd-351fd37b50d0")
+	)
+	(junction
+		(at 167.64 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95521d55-a2fd-5359-8ae1-6a9db492ae29")
 	)
 	(sheet_instances
 		(path "/"

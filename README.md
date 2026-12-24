@@ -13,7 +13,7 @@ Arduino UNO R4 Minima 用のシールドとスケッチで、進角調整（[UNO
 | --- | --- |
 | スケッチ | 初版。PC 上の模擬試験と R4 Minima 用のビルドまで。**実機では未確認** |
 | 集計スクリプト | 初版。模擬データで確認済み |
-| 回路 | 設計メモ（[docs/circuit.md](docs/circuit.md)）、部品表（[docs/bom.md](docs/bom.md)）、KiCad の回路図と基板 v0.2（[hardware/](hardware/)、ERC・DRC 済み）。**製造はまだ** |
+| 回路 | 設計メモ（[docs/circuit.md](docs/circuit.md)）、部品表（[docs/bom.md](docs/bom.md)）、KiCad の回路図と基板 v0.3（[hardware/](hardware/)、ERC・DRC 済み）。**製造はまだ** |
 
 ## 測り方
 
