@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "KnockShield") (type "KiCad") (uri "${KIPRJMOD}/KnockShield.kicad_sym") (options "") (descr ""))
+)

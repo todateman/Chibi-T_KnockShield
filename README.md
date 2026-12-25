@@ -13,7 +13,7 @@ Arduino UNO R4 Minima 用のシールドとスケッチで、進角調整（[UNO
 | --- | --- |
 | スケッチ | 初版。PC 上の模擬試験と R4 Minima 用のビルドまで。**実機では未確認** |
 | 集計スクリプト | 初版。模擬データで確認済み |
-| 回路 | 設計メモのみ（[docs/circuit.md](docs/circuit.md)）。試作の後に KiCad で起こす |
+| 回路 | 設計メモ（[docs/circuit.md](docs/circuit.md)）、部品表（[docs/bom.md](docs/bom.md)）、KiCad の回路図と基板 v0.3（[hardware/](hardware/)、ERC・DRC 済み）。**発注済み。実機では未確認** |
 
 ## 測り方
 
@@ -93,6 +93,8 @@ python3 tools/test_knock_report.py
 | `src/tpic8101.h` | TPIC8101 のコマンドと換算表 |
 | `tools/knock_report.py` | 回転域 × 実点火角ごとの集計 |
 | `docs/circuit.md` | 回路の設計メモと試作の確認手順 |
+| `docs/bom.md` | 部品表 |
+| `hardware/` | KiCad 10 の回路図、基板、自作のシンボルとフットプリント。`production/` は発注に使った製造データ |
 
 ## 参考
 
